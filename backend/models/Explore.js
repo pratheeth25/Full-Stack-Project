@@ -1,0 +1,69 @@
+import mongoose from "mongoose";
+
+const exploreSchema= new mongoose.Schema(
+{
+    name:{
+        type:String,
+        required:true,
+        unique:true,
+    },
+    description1:{
+        type:String,
+        required:true,
+    },
+    image1:{
+        type:String,
+        required:true,
+    },
+    description2:{
+        type:String,
+        required:true
+    },
+    details1:{
+        description3:{
+            type:String,
+            required:true,
+        },
+        image2:{
+            type:String,
+            required:true
+        }
+    },
+    details2:{
+        description4:{
+            type:String,
+            required:true,
+        },
+        image3:{
+            type:String,
+            required:true
+        }
+    },
+    image4:{
+        type:String,
+        required:true,
+    },
+    details:{
+        state:{
+            type:String,
+            required:true,
+        },
+        city:{
+            type:String,
+            required:false,
+            unique:false,
+        },
+        nearestAirport:{
+            type:String,
+            required:true,
+        },
+        nearestRailwayStation:{
+            type:String,
+            required:true,
+        }
+    }
+},
+    {timestamps:true}
+);
+
+export default mongoose.model("Explore", exploreSchema);
